@@ -1,0 +1,13 @@
+[
+ {"id": "T01", "name": "Typed URL",        "text": "Open the website http://127.0.0.1:8080/ by typing its address in the address bar."},
+ {"id": "T02", "name": "Link navigation",  "text": "On http://127.0.0.1:8080/, click the Articles link, then click the article \"SQLite and the History file\"."},
+ {"id": "T03", "name": "Back button",      "text": "Press the browser's Back button to return to the Articles list, then click the article \"Timelines with Plaso\"."},
+ {"id": "T04", "name": "Site search",      "text": "Open http://127.0.0.1:8080/search, type the word \"cookies\" in the search box, press Search, then click the result."},
+ {"id": "T05", "name": "Scroll and read",  "text": "Open http://127.0.0.1:8080/articles/1 and scroll down until you see the last paragraph, \"Paragraph 40\"."},
+ {"id": "T06", "name": "Login",            "text": "Open http://127.0.0.1:8080/login and log in.  Username: labuser   Password: Lab-Pass-2026   If the browser offers to save the password, choose Never."},
+ {"id": "T07", "name": "Change setting",   "text": "Open http://127.0.0.1:8080/account, set Theme to \"dark\", tick Newsletter, and click Save settings."},
+ {"id": "T08", "name": "Form submit",      "text": "Open http://127.0.0.1:8080/contact, fill in  Name: Test User   Email: test.user@example.com   Message: Hello from the study   and click Send."},
+ {"id": "T09", "name": "Download",         "text": "Open http://127.0.0.1:8080/files and click report.pdf to download it."},
+ {"id": "T10", "name": "New tab and close","text": "Open a new tab, go to http://127.0.0.1:8080/articles/4 in that tab, then close that tab."},
+ {"id": "T11", "name": "Web search",       "text": "Use Google to search for \"digital forensics wikipedia\", then click the Wikipedia result \"Digital forensics\"."}
+]

@@ -1,0 +1,22 @@
+"Source Name",URL,"Date Accessed","Referrer URL",Title,"Program Name",Domain,Username,"Data Source"
+History,http://127.0.0.1:8080/,"2026-12-06 19:49:06 EET",http://127.0.0.1:8080/,"HVA Lab Site","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,http://127.0.0.1:8080/,"2026-12-06 19:49:06 EET",http://127.0.0.1:8080/,"HVA Lab Site","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles","2026-12-06 19:49:15 EET","http://127.0.0.1:8080/articles",Articles,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles/2","2026-12-06 19:49:07 EET","http://127.0.0.1:8080/articles/2","SQLite and the History file","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles","2026-12-06 19:49:15 EET","http://127.0.0.1:8080/articles",Articles,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles/3","2026-12-06 19:49:17 EET","http://127.0.0.1:8080/articles/3","Timelines with Plaso","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/search","2026-12-06 19:49:21 EET","http://127.0.0.1:8080/search",Search,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/search?q=cookies","2026-12-06 19:49:23 EET","http://127.0.0.1:8080/search?q=cookies",Search,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles/4","2026-12-06 19:50:18 EET","http://127.0.0.1:8080/articles/4","Cookies and sessions","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles/1","2026-12-06 19:49:31 EET","http://127.0.0.1:8080/articles/1","Browser artifacts 101","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/login","2026-12-06 19:49:38 EET","http://127.0.0.1:8080/login",Login,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/account","2026-12-06 19:49:45 EET","http://127.0.0.1:8080/account",Account,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/account","2026-12-06 19:49:45 EET","http://127.0.0.1:8080/account",Account,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/settings","2026-12-06 19:49:47 EET","http://127.0.0.1:8080/settings","Settings saved","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/contact","2026-12-06 19:50:00 EET","http://127.0.0.1:8080/contact","Message sent","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/contact","2026-12-06 19:50:00 EET","http://127.0.0.1:8080/contact","Message sent","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/files","2026-12-06 19:50:06 EET","http://127.0.0.1:8080/files",Files,"Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"http://127.0.0.1:8080/articles/4","2026-12-06 19:50:18 EET","http://127.0.0.1:8080/articles/4","Cookies and sessions","Google Chrome",127.0.0.1,Default,LogicalFileSet3
+History,"https://www.google.com/search?q=digital+forensics+wikipedia","2026-12-06 19:50:23 EET","https://www.google.com/search?q=digital+forensics+wikipedia","https://www.google.com/search?q=digital+forensics+wikipedia&sei=X6AVa4vSIPm0ruEPufW18Qs","Google Chrome",google.com,Default,LogicalFileSet3
+History,"https://www.google.com/search?q=digital+forensics+wikipedia&sei=X6AVa4vSIPm0ruEPufW18Qs","2026-12-06 19:50:25 EET","https://www.google.com/search?q=digital+forensics+wikipedia&sei=X6AVa4vSIPm0ruEPufW18Qs","https://www.google.com/search?q=digital+forensics+wikipedia&sei=X6AVa4vSIPm0ruEPufW18Qs","Google Chrome",google.com,Default,LogicalFileSet3
+History,"https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Ddigital%2Bforensics%2Bwikipedia%26sei%3DX6AVa4vSIPm0ruEPufW18Qs&q=EgRScKe8GODA1tgGIjABalI-8vJYdtgbtkaTy2cYJtjH3uAUfWGRr-6UEqPHAYoI7V2uYQwlXOREY5bbig4yAVJaAUNg_ffuiu-pwq5y","2026-12-06 19:50:25 EET","https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Ddigital%2Bforensics%2Bwikipedia%26sei%3DX6AVa4vSIPm0ruEPufW18Qs&q=EgRScKe8GODA1tgGIjABalI-8vJYdtgbtkaTy2cYJtjH3uAUfWGRr-6UEqPHAYoI7V2uYQwlXOREY5bbig4yAVJaAUNg_ffuiu-pwq5y","https://www.google.com/search?q=digital+forensics+wikipedia&sei=X6AVa4vSIPm0ruEPufW18Qs","Google Chrome",google.com,Default,LogicalFileSet3

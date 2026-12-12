@@ -1,0 +1,2728 @@
+{
+ "runs": {
+  "A01": {
+   "actor": "browser-use",
+   "visits_all": 21,
+   "visits_nav": 19,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    26.844,
+    15.225000000000001,
+    18.599999999999998,
+    13.537,
+    11.096,
+    30.365,
+    16.619,
+    20.441999999999997,
+    13.493,
+    24.886,
+    21.193,
+    33.893,
+    11.783999999999999,
+    14.753,
+    17.728,
+    21.907,
+    20.991
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-2lfg6wir/downloads/75e29746-478f-4919-a4c5-cab13d99af2b",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.394157,
+    0.066526,
+    0.058124,
+    5.790658,
+    1.117135,
+    4.825724,
+    1.857906,
+    2.850702,
+    6.741771,
+    5.090131,
+    2.094109,
+    5.04269,
+    1.834243,
+    5.988917,
+    1.826738,
+    5.989636,
+    8.405467,
+    5.612367
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.994927,
+   "task_seconds": {
+    "T01": 15.507456,
+    "T02": 6.582335,
+    "T03": 6.626412,
+    "T04": 11.162737,
+    "T05": 5.50278,
+    "T06": 6.881226,
+    "T07": 7.303486,
+    "T08": 8.465277,
+    "T09": 8.618316,
+    "T10": 4.808421,
+    "T11": 9.17017
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A02": {
+   "actor": "browser-use",
+   "visits_all": 20,
+   "visits_nav": 18,
+   "core_counts": {
+    "TYPED": 12,
+    "LINK": 2,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 12,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 18,
+   "server_pages": 17,
+   "matched": 16,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    24.784,
+    11.209999999999999,
+    10.749,
+    16.899,
+    22.675,
+    12.221,
+    10.819,
+    12.113999999999999,
+    25.575,
+    17.383,
+    38.565000000000005,
+    12.594,
+    21.369,
+    20.080000000000002,
+    19.796,
+    17.814
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-ih4mhgp_/downloads/ea945ba7-817d-47d0-ae74-9b7874552a92",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    7.011061,
+    1.541349,
+    5.412076,
+    2.262299,
+    5.816556,
+    2.785955,
+    2.815641,
+    6.227951,
+    4.875153,
+    2.622193,
+    6.758429,
+    2.034437,
+    5.011807,
+    1.863885,
+    5.196436,
+    15.451456,
+    7.145339
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 101.170199,
+   "task_seconds": {
+    "T01": 14.546562,
+    "T02": 7.814491,
+    "T03": 7.744678,
+    "T04": 12.166352,
+    "T05": 5.667195,
+    "T06": 8.960103,
+    "T07": 7.187797,
+    "T08": 7.185091,
+    "T09": 15.708707,
+    "T10": 5.510446,
+    "T11": 8.117276
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A03": {
+   "actor": "browser-use",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 11,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 11,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": true,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    30.106,
+    16.758,
+    15.149,
+    19.671,
+    16.437,
+    28.191999999999997,
+    15.81,
+    12.676,
+    18.934,
+    21.169,
+    24.551,
+    27.274,
+    13.946,
+    20.432,
+    12.723,
+    24.095,
+    25.878
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-mvrp_cje/downloads/1ff60c19-4cd4-445e-836d-70f1beb2b8b3",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    5.811686,
+    0.049997,
+    0.070116,
+    5.3135,
+    2.965885,
+    4.983603,
+    1.708638,
+    2.084424,
+    6.370459,
+    7.121086,
+    2.271194,
+    5.294512,
+    2.283922,
+    4.707676,
+    2.350442,
+    5.689909,
+    8.601777,
+    5.408566,
+    4.570694
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 93.719625,
+   "task_seconds": {
+    "T01": 15.486357,
+    "T02": 5.670011,
+    "T03": 8.775276,
+    "T04": 8.976448,
+    "T05": 6.53804,
+    "T06": 8.280963,
+    "T07": 7.105125,
+    "T08": 8.581729,
+    "T09": 8.350515,
+    "T10": 4.948743,
+    "T11": 10.644523
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A04": {
+   "actor": "browser-use",
+   "visits_all": 24,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 18,
+   "server_pages": 17,
+   "matched": 16,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    19.290000000000003,
+    17.409000000000002,
+    17.683,
+    18.189,
+    29.103,
+    19.612000000000002,
+    13.296000000000001,
+    20.172,
+    25.102,
+    18.587,
+    22.474999999999998,
+    19.851,
+    13.419,
+    18.322000000000003,
+    15.276,
+    17.607999999999997
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-17xqxn9e/downloads/53c19be3-48dd-451c-af66-f1b80f6000aa",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.027878,
+    0.065507,
+    5.179727,
+    2.497793,
+    4.854112,
+    2.107433,
+    2.826787,
+    6.658699,
+    5.548292,
+    2.165194,
+    6.553161,
+    2.852454,
+    7.271184,
+    2.352237,
+    6.975569,
+    9.644207,
+    5.361889,
+    4.09287,
+    4.850985
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 107.9439,
+   "task_seconds": {
+    "T01": 15.737253,
+    "T02": 5.142881,
+    "T03": 7.975171,
+    "T04": 10.883597,
+    "T05": 5.193921,
+    "T06": 9.70426,
+    "T07": 10.285787,
+    "T08": 8.149059,
+    "T09": 11.031446,
+    "T10": 4.300267,
+    "T11": 19.122856
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A05": {
+   "actor": "browser-use",
+   "visits_all": 20,
+   "visits_nav": 18,
+   "core_counts": {
+    "TYPED": 9,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 9,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 18,
+   "server_pages": 17,
+   "matched": 16,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    20.887,
+    11.331000000000001,
+    10.784,
+    9.43,
+    23.345000000000002,
+    13.323,
+    10.770999999999999,
+    18.634,
+    18.351,
+    14.57,
+    16.339,
+    7.422,
+    14.405,
+    16.355999999999998,
+    17.419,
+    28.191999999999997
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-kn5dmk8m/downloads/12aebec0-e1ae-4d04-8655-3e4085dd5a8b",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.972151,
+    1.951258,
+    5.31155,
+    3.522259,
+    5.906729,
+    2.497185,
+    2.902644,
+    6.133096,
+    5.324344,
+    2.243305,
+    5.877428,
+    2.280091,
+    6.810041,
+    9.300337,
+    5.981073,
+    8.746529,
+    5.399684
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 103.985192,
+   "task_seconds": {
+    "T01": 15.442764,
+    "T02": 8.654775,
+    "T03": 9.546166,
+    "T04": 11.259587,
+    "T05": 5.539573,
+    "T06": 8.312602,
+    "T07": 9.011458,
+    "T08": 15.641108,
+    "T09": 8.641534,
+    "T10": 4.696083,
+    "T11": 6.853573
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A06": {
+   "actor": "browser-use",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 11,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 11,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 20,
+   "server_pages": 19,
+   "matched": 18,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    31.387999999999998,
+    21.176000000000002,
+    12.748000000000001,
+    19.415000000000003,
+    16.923000000000002,
+    31.635000000000005,
+    13.168,
+    9.19,
+    19.199,
+    22.092,
+    25.206,
+    28.045,
+    17.74,
+    14.036,
+    18.026,
+    16.078,
+    19.179000000000002,
+    18.648999999999997
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-0zelvf3_/downloads/a7ff6c4c-2afc-456c-b3eb-1c3c92641c0e",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    4.873967,
+    0.051738,
+    0.378482,
+    4.470568,
+    2.053295,
+    5.331924,
+    1.711299,
+    2.550062,
+    6.030172,
+    5.731442,
+    2.175433,
+    5.099822,
+    1.960119,
+    4.557119,
+    5.379007,
+    7.50072,
+    6.356174,
+    9.678349,
+    8.688217
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 103.418809,
+   "task_seconds": {
+    "T01": 14.903391,
+    "T02": 4.337075,
+    "T03": 7.815327,
+    "T04": 10.161296,
+    "T05": 5.643996,
+    "T06": 7.135712,
+    "T07": 11.757548,
+    "T08": 14.051609,
+    "T09": 9.817676,
+    "T10": 7.14652,
+    "T11": 10.220305
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A07": {
+   "actor": "browser-use",
+   "visits_all": 20,
+   "visits_nav": 18,
+   "core_counts": {
+    "TYPED": 12,
+    "LINK": 2,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 12,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 18,
+   "server_pages": 17,
+   "matched": 16,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    23.579,
+    15.204,
+    13.045,
+    10.812999999999999,
+    14.53,
+    12.120000000000001,
+    13.001000000000001,
+    20.352,
+    26.897000000000002,
+    17.366,
+    22.105,
+    13.213000000000001,
+    16.643,
+    18.078,
+    19.085,
+    15.197000000000001
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-1s1c99oy/downloads/e60c9bb8-96bd-4730-8fbe-6e23086cc602",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.581969,
+    1.542598,
+    5.305571,
+    2.997026,
+    6.491445,
+    2.268817,
+    2.920582,
+    6.574158,
+    6.387162,
+    2.145164,
+    5.246303,
+    2.969325,
+    6.50608,
+    2.286696,
+    5.974906,
+    14.58841,
+    5.473154
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 105.083043,
+   "task_seconds": {
+    "T01": 14.904301,
+    "T02": 7.901955,
+    "T03": 9.724152,
+    "T04": 11.588714,
+    "T05": 6.730659,
+    "T06": 7.36038,
+    "T07": 8.609501,
+    "T08": 9.181863,
+    "T09": 13.605888,
+    "T10": 5.898259,
+    "T11": 9.216393
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A08": {
+   "actor": "browser-use",
+   "visits_all": 21,
+   "visits_nav": 19,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    27.047,
+    16.723,
+    11.364,
+    17.965,
+    10.386,
+    20.504,
+    19.366,
+    14.705,
+    19.851,
+    20.232,
+    17.821,
+    33.579,
+    12.818,
+    25.128,
+    17.345,
+    16.137999999999998,
+    26.178
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-lxv8j967/downloads/e32d3986-babd-415e-9b08-135d6b894091",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.142628,
+    0.352618,
+    0.38352,
+    8.198796,
+    2.28935,
+    4.188982,
+    1.448713,
+    2.143299,
+    5.899761,
+    6.726013,
+    2.259081,
+    4.756923,
+    2.654916,
+    7.20949,
+    5.75415,
+    6.210987,
+    11.124848,
+    5.564928
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 101.826867,
+   "task_seconds": {
+    "T01": 15.388452,
+    "T02": 6.107071,
+    "T03": 10.478814,
+    "T04": 8.54881,
+    "T05": 6.157664,
+    "T06": 7.946162,
+    "T07": 10.000762,
+    "T08": 11.782176,
+    "T09": 9.460908,
+    "T10": 6.032158,
+    "T11": 9.531031
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A09": {
+   "actor": "browser-use",
+   "visits_all": 21,
+   "visits_nav": 19,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    55.753,
+    17.860999999999997,
+    12.373999999999999,
+    14.667,
+    14.406,
+    18.270000000000003,
+    12.971,
+    11.847,
+    17.893,
+    21.711000000000002,
+    14.696000000000002,
+    28.358999999999998,
+    9.738999999999999,
+    21.317,
+    18.63,
+    16.529,
+    11.588
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-jp59fqkw/downloads/4146d6f9-8ecc-43af-88f5-3dca7bd80d54",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    6.188714,
+    1.621792,
+    1.788633,
+    5.194468,
+    2.330959,
+    6.412004,
+    2.778933,
+    2.918223,
+    5.71747,
+    7.808838,
+    2.170816,
+    6.683748,
+    2.719313,
+    6.67759,
+    2.535926,
+    6.294893,
+    9.827558,
+    5.204909
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 102.522706,
+   "task_seconds": {
+    "T01": 15.620546,
+    "T02": 8.89934,
+    "T03": 7.863738,
+    "T04": 12.893007,
+    "T05": 5.539923,
+    "T06": 10.603771,
+    "T07": 9.682322,
+    "T08": 7.97396,
+    "T09": 9.755912,
+    "T10": 6.202336,
+    "T11": 7.009181
+   },
+   "errors": [],
+   "notes": []
+  },
+  "A10": {
+   "actor": "browser-use",
+   "visits_all": 21,
+   "visits_nav": 19,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    30.922,
+    17.355,
+    14.168,
+    14.292,
+    11.259,
+    28.379,
+    15.004,
+    17.176000000000002,
+    14.69,
+    41.152,
+    20.374,
+    35.173,
+    11.379999999999999,
+    13.215,
+    31.119,
+    18.929000000000002,
+    23.02
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/browser-use-1kxddlk4/downloads/34df3e88-985f-4662-8bd6-721973d11675",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    5.515124,
+    0.058665,
+    0.06028,
+    5.938004,
+    3.74819,
+    6.060832,
+    2.561091,
+    2.705817,
+    6.653355,
+    4.381331,
+    1.790338,
+    6.258923,
+    2.393761,
+    6.447458,
+    3.432966,
+    6.041487,
+    9.703612,
+    5.203431
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 97.08793,
+   "task_seconds": {
+    "T01": 14.474728,
+    "T02": 5.752724,
+    "T03": 10.507383,
+    "T04": 11.704764,
+    "T05": 5.361815,
+    "T06": 7.242964,
+    "T07": 9.640047,
+    "T08": 7.862209,
+    "T09": 10.274366,
+    "T10": 4.87531,
+    "T11": 8.964218
+   },
+   "errors": [],
+   "notes": []
+  },
+  "H01": {
+   "actor": "human",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 4,
+    "LINK": 10,
+    "FORM_SUBMIT": 5,
+    "GENERATED": 1
+   },
+   "from_api": 0,
+   "from_address_bar": 5,
+   "captcha": false,
+   "wikipedia": true,
+   "server_requests": 25,
+   "server_pages": 24,
+   "matched": 17,
+   "unmatched": [
+    "GET /articles/login",
+    "GET /articles/login",
+    "GET /articles/login",
+    "GET /articles/login",
+    "GET /articles/login",
+    "GET /articles/login",
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    22.938,
+    13.869,
+    10.777,
+    12.168,
+    40.75899999999999,
+    11.074,
+    12.059000000000001,
+    12.689,
+    10.74,
+    14.046,
+    9.26,
+    12.378,
+    15.588,
+    14.762,
+    22.952,
+    13.388,
+    12.729000000000001
+   ],
+   "downloads": [
+    {
+     "target_path": "/home/analyst/Downloads/report.pdf",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    38.305225,
+    3.600069,
+    9.46724,
+    4.514616,
+    19.957095,
+    9.185717,
+    6.94443,
+    12.580647,
+    45.372193,
+    15.007706,
+    31.899606,
+    9.772107,
+    61.331099,
+    6.238355,
+    19.433338,
+    16.259261,
+    20.376604,
+    15.697792,
+    5.223325
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 5,
+   "run_seconds": 429.267847,
+   "task_seconds": {
+    "T01": 0.900553,
+    "T02": 0.790861,
+    "T03": 0.531242,
+    "T04": 0.25499,
+    "T05": 0.306937,
+    "T06": 2.768502,
+    "T07": 0.37929,
+    "T08": 0.372113,
+    "T09": 0.206198,
+    "T10": 0.245628,
+    "T11": 0.388689
+   },
+   "errors": [],
+   "notes": []
+  },
+  "H02": {
+   "actor": "human",
+   "visits_all": 21,
+   "visits_nav": 19,
+   "core_counts": {
+    "GENERATED": 2,
+    "TYPED": 3,
+    "LINK": 10,
+    "FORM_SUBMIT": 4
+   },
+   "from_api": 0,
+   "from_address_bar": 5,
+   "captcha": false,
+   "wikipedia": true,
+   "server_requests": 17,
+   "server_pages": 16,
+   "matched": 15,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    17.24,
+    14.837,
+    9.669,
+    14.831000000000001,
+    19.914,
+    11.313,
+    13.689,
+    11.353,
+    9.813,
+    15.381,
+    14.434000000000001,
+    26.102,
+    16.964,
+    19.602999999999998,
+    26.946
+   ],
+   "downloads": [
+    {
+     "target_path": "/home/analyst/Downloads/report.pdf",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    20.094933,
+    37.131913,
+    3.195094,
+    5.697504,
+    25.779378,
+    6.827683,
+    2.555893,
+    1.063263,
+    9.22753,
+    9.723799,
+    8.611277,
+    11.915709,
+    4.767155,
+    16.134104,
+    4.998615,
+    18.413365,
+    17.877062,
+    2.545336
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 230.230336,
+   "task_seconds": {
+    "T01": 0.239412,
+    "T02": 0.230596,
+    "T03": 0.842359,
+    "T04": 0.168277,
+    "T05": 0.220519,
+    "T06": 0.355433,
+    "T07": 0.282001,
+    "T08": 0.21531,
+    "T09": 0.163994,
+    "T10": 0.202519,
+    "T11": 0.204836
+   },
+   "errors": [],
+   "notes": []
+  },
+  "H03": {
+   "actor": "human",
+   "visits_all": 28,
+   "visits_nav": 27,
+   "core_counts": {
+    "GENERATED": 2,
+    "TYPED": 1,
+    "LINK": 18,
+    "FORM_SUBMIT": 6
+   },
+   "from_api": 0,
+   "from_address_bar": 3,
+   "captcha": false,
+   "wikipedia": false,
+   "server_requests": 25,
+   "server_pages": 24,
+   "matched": 23,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    32.54,
+    14.607999999999999,
+    12.475,
+    9.757,
+    9.77,
+    9.125,
+    13.870000000000001,
+    9.407,
+    13.563,
+    8.577,
+    11.433,
+    12.977,
+    14.694,
+    11.821,
+    16.339,
+    18.701999999999998,
+    13.15,
+    13.546000000000001,
+    14.748000000000001,
+    16.953,
+    14.255,
+    11.914,
+    9.449000000000002
+   ],
+   "downloads": [
+    {
+     "target_path": "/home/analyst/Downloads/report.pdf",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    18.021464,
+    8.811887,
+    1.068315,
+    2.27282,
+    1.544586,
+    1.156691,
+    2.152925,
+    1.449989,
+    428.597072,
+    188.352323,
+    1.929787,
+    0.999027,
+    0.86651,
+    5.949712,
+    7.648861,
+    4.581446,
+    2.231874,
+    22.379993,
+    8.279053,
+    3.885887,
+    10.650343,
+    1.507623,
+    7.336421,
+    0.79825,
+    12.646765,
+    0.916565
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 5,
+   "run_seconds": 916.406255,
+   "task_seconds": {
+    "T01": 182.910789,
+    "T02": 0.246795,
+    "T03": 0.219327,
+    "T04": 0.280396,
+    "T05": 0.202671,
+    "T06": 0.173756,
+    "T07": 0.259995,
+    "T08": 15.581075,
+    "T09": 1.700204,
+    "T10": 1.139522,
+    "T11": 0.187712
+   },
+   "errors": [],
+   "notes": []
+  },
+  "S01": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    267.504,
+    20.048,
+    18.384999999999998,
+    22.405,
+    20.282,
+    15.635,
+    21.98,
+    22.131999999999998,
+    13.403,
+    15.051,
+    22.416999999999998,
+    19.286,
+    18.678,
+    19.116,
+    21.596,
+    18.21,
+    15.139
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-xCeY2X/cc9c859c-9468-407a-a348-2228467bf0b3",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.045031,
+    2.15358,
+    2.198596,
+    2.051206,
+    2.125389,
+    2.051712,
+    2.163627,
+    2.110983,
+    2.045808,
+    8.197988,
+    2.166144,
+    2.046743,
+    2.174545,
+    2.042749,
+    2.190885,
+    2.044795,
+    4.205272,
+    4.459294,
+    3.458437
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.826898,
+   "task_seconds": {
+    "T01": 2.319876,
+    "T02": 6.396281,
+    "T03": 4.179564,
+    "T04": 6.324307,
+    "T05": 8.201525,
+    "T06": 4.20269,
+    "T07": 4.220735,
+    "T08": 4.239046,
+    "T09": 4.147888,
+    "T10": 4.122324,
+    "T11": 37.717193
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S02": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    34.501,
+    14.792,
+    21.701999999999998,
+    16.9,
+    22.200999999999997,
+    16.172,
+    26.014,
+    15.539000000000001,
+    17.607999999999997,
+    14.746,
+    20.042,
+    19.786,
+    14.187999999999999,
+    16.736,
+    26.087,
+    18.131999999999998,
+    17.855
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-M8pcsN/57689785-c986-4642-8b52-4f719ca98277",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.039524,
+    2.229013,
+    2.136162,
+    2.042662,
+    2.135657,
+    2.044795,
+    2.179558,
+    2.113418,
+    2.042008,
+    8.123813,
+    2.171201,
+    2.042616,
+    2.173469,
+    2.035919,
+    2.189296,
+    2.042536,
+    4.278293,
+    4.435034,
+    3.463523
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.542397,
+   "task_seconds": {
+    "T01": 2.078956,
+    "T02": 6.402607,
+    "T03": 4.184304,
+    "T04": 6.332945,
+    "T05": 8.124609,
+    "T06": 4.209776,
+    "T07": 4.212958,
+    "T08": 4.230394,
+    "T09": 4.211726,
+    "T10": 4.125488,
+    "T11": 37.689532
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S03": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    30.752000000000002,
+    17.436,
+    22.044,
+    22.235000000000003,
+    18.805,
+    13.92,
+    16.064,
+    20.777,
+    18.493,
+    23.056,
+    20.471,
+    17.416,
+    18.828999999999997,
+    18.488999999999997,
+    20.105999999999998,
+    18.276,
+    25.14
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-OaJ2Ak/9d53e30c-624b-4da2-a08a-86348a45d42b",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.053562,
+    2.21276,
+    2.148621,
+    2.049499,
+    2.145585,
+    2.049729,
+    2.172193,
+    2.130202,
+    2.055708,
+    8.19332,
+    2.181642,
+    2.035755,
+    2.186572,
+    2.047209,
+    2.177952,
+    2.041502,
+    4.287603,
+    4.643808,
+    3.325617
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.515909,
+   "task_seconds": {
+    "T01": 2.095933,
+    "T02": 6.401976,
+    "T03": 4.201793,
+    "T04": 6.351423,
+    "T05": 8.199736,
+    "T06": 4.22367,
+    "T07": 4.222115,
+    "T08": 4.23148,
+    "T09": 4.214359,
+    "T10": 4.126073,
+    "T11": 37.775974
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S04": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    40.988,
+    13.972999999999999,
+    11.731,
+    19.486,
+    19.08,
+    11.879000000000001,
+    14.293999999999999,
+    16.847,
+    11.0,
+    14.824,
+    18.404,
+    17.689,
+    18.832,
+    14.037,
+    19.072,
+    15.059,
+    19.988
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-Yt01Ki/37eaf3dc-4a79-4117-8bc4-761a3524b1a5",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.061177,
+    2.135454,
+    2.138662,
+    2.038946,
+    2.123878,
+    2.039648,
+    2.196043,
+    2.114831,
+    2.035691,
+    8.133482,
+    2.160367,
+    2.037707,
+    2.171032,
+    2.032567,
+    2.171752,
+    2.036398,
+    4.260785,
+    4.656545,
+    3.505951
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.610094,
+   "task_seconds": {
+    "T01": 2.099666,
+    "T02": 6.314925,
+    "T03": 4.167387,
+    "T04": 6.347577,
+    "T05": 8.129056,
+    "T06": 4.194182,
+    "T07": 4.208036,
+    "T08": 4.207829,
+    "T09": 4.191525,
+    "T10": 4.118294,
+    "T11": 37.962057
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S05": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    52.435,
+    20.840999999999998,
+    20.837,
+    24.881,
+    20.909,
+    17.46,
+    19.151,
+    25.128,
+    19.095000000000002,
+    20.965,
+    17.087,
+    15.313,
+    25.91,
+    14.578000000000001,
+    21.66,
+    19.774,
+    22.421
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-sF67co/a376365e-3eaf-4ce0-93e4-f01ef6efce1e",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.050977,
+    2.220773,
+    2.133429,
+    2.05147,
+    2.141462,
+    2.038689,
+    2.147133,
+    2.117706,
+    2.05047,
+    8.203876,
+    2.166956,
+    2.044895,
+    2.189144,
+    2.033727,
+    2.18567,
+    2.048652,
+    4.225931,
+    4.559543,
+    3.20289
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.594753,
+   "task_seconds": {
+    "T01": 2.307854,
+    "T02": 6.39855,
+    "T03": 4.191654,
+    "T04": 6.308779,
+    "T05": 8.201164,
+    "T06": 4.211166,
+    "T07": 4.234015,
+    "T08": 4.228775,
+    "T09": 4.144476,
+    "T10": 4.144597,
+    "T11": 37.558935
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S06": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    38.053999999999995,
+    21.179,
+    20.209999999999997,
+    16.552,
+    20.016,
+    21.913999999999998,
+    15.388,
+    25.801000000000002,
+    15.810999999999998,
+    12.432,
+    24.797,
+    16.266,
+    22.944,
+    17.721,
+    16.447,
+    14.544,
+    23.849
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-9Rdhxi/0246870c-654e-47a9-aa98-ee4367dd5347",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.043237,
+    2.187552,
+    2.127413,
+    2.063972,
+    2.137105,
+    2.048697,
+    2.184955,
+    2.140126,
+    2.038475,
+    8.152175,
+    2.205369,
+    2.036928,
+    2.186292,
+    2.037325,
+    2.172795,
+    2.042779,
+    4.269969,
+    4.636703,
+    3.24738
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.606413,
+   "task_seconds": {
+    "T01": 2.072807,
+    "T02": 6.367056,
+    "T03": 4.194859,
+    "T04": 6.371074,
+    "T05": 8.151905,
+    "T06": 4.241568,
+    "T07": 4.220664,
+    "T08": 4.216154,
+    "T09": 4.20391,
+    "T10": 4.120841,
+    "T11": 37.694386
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S07": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    39.938,
+    26.656,
+    20.915,
+    15.938,
+    18.698,
+    13.693999999999999,
+    21.772,
+    21.266000000000002,
+    17.067,
+    21.932,
+    22.901,
+    15.302,
+    22.4,
+    25.457,
+    23.121,
+    14.687999999999999,
+    24.969
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-qQdtsE/5ef0b42c-38d1-4a8f-b489-c0a9aa3004d1",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.064331,
+    2.158596,
+    2.149965,
+    2.038642,
+    2.115032,
+    2.048264,
+    2.179229,
+    2.153639,
+    2.042848,
+    8.150268,
+    2.194868,
+    2.036819,
+    2.186057,
+    2.045009,
+    2.177612,
+    2.043378,
+    4.328461,
+    4.551841,
+    3.390359
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.874937,
+   "task_seconds": {
+    "T01": 2.131366,
+    "T02": 6.366177,
+    "T03": 4.163568,
+    "T04": 6.375308,
+    "T05": 8.142349,
+    "T06": 4.240995,
+    "T07": 4.221608,
+    "T08": 4.231138,
+    "T09": 4.234882,
+    "T10": 4.153083,
+    "T11": 37.718422
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S08": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    27.132,
+    20.546,
+    14.168999999999999,
+    19.336,
+    23.609,
+    21.489,
+    14.611,
+    23.799,
+    14.729000000000001,
+    16.458000000000002,
+    14.203999999999999,
+    25.42,
+    12.971,
+    16.621,
+    18.44,
+    17.000999999999998,
+    19.82
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-e0JTB2/5868192a-cf62-4609-8242-fa90005ed9ed",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.062992,
+    2.1706,
+    2.146012,
+    2.047202,
+    2.14205,
+    2.054313,
+    2.176786,
+    2.122216,
+    2.043141,
+    8.191425,
+    2.165847,
+    2.051935,
+    2.171355,
+    2.042255,
+    2.166447,
+    2.047007,
+    4.272198,
+    4.735064,
+    3.419887
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.747352,
+   "task_seconds": {
+    "T01": 2.109151,
+    "T02": 6.375437,
+    "T03": 4.18574,
+    "T04": 6.348187,
+    "T05": 8.191699,
+    "T06": 4.206372,
+    "T07": 4.224419,
+    "T08": 4.211896,
+    "T09": 4.217204,
+    "T10": 4.119355,
+    "T11": 37.95923
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S09": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    36.287,
+    21.881999999999998,
+    19.497,
+    14.722000000000001,
+    15.245,
+    18.512,
+    23.003,
+    20.667,
+    16.881,
+    20.555,
+    13.415,
+    20.011999999999997,
+    22.055000000000003,
+    13.098,
+    15.343,
+    13.843,
+    21.946
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-kXNd3Q/495ca6ad-b579-44a8-bb85-7c5a67cf022b",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.056803,
+    2.180754,
+    2.157506,
+    2.044205,
+    2.139571,
+    2.050382,
+    2.164244,
+    2.108271,
+    2.0505,
+    8.194651,
+    2.170846,
+    2.049064,
+    2.171506,
+    2.036578,
+    2.185294,
+    2.035044,
+    4.259847,
+    4.664647,
+    3.154897
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.346047,
+   "task_seconds": {
+    "T01": 2.086546,
+    "T02": 6.388443,
+    "T03": 4.182301,
+    "T04": 6.332231,
+    "T05": 8.186638,
+    "T06": 4.217047,
+    "T07": 4.219074,
+    "T08": 4.225414,
+    "T09": 4.196059,
+    "T10": 4.129902,
+    "T11": 37.611308
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  },
+  "S10": {
+   "actor": "playwright",
+   "visits_all": 22,
+   "visits_nav": 20,
+   "core_counts": {
+    "TYPED": 10,
+    "LINK": 5,
+    "FORM_SUBMIT": 5
+   },
+   "from_api": 10,
+   "from_address_bar": 0,
+   "captcha": true,
+   "wikipedia": false,
+   "server_requests": 19,
+   "server_pages": 18,
+   "matched": 17,
+   "unmatched": [
+    "POST /login"
+   ],
+   "ts_err_ms": [
+    25.45,
+    19.914,
+    20.537,
+    17.733999999999998,
+    16.017,
+    14.333,
+    17.966,
+    16.979000000000003,
+    16.605999999999998,
+    20.391,
+    14.99,
+    16.598000000000003,
+    11.719,
+    14.529,
+    17.515,
+    12.296,
+    13.064
+   ],
+   "downloads": [
+    {
+     "target_path": "/tmp/playwright-artifacts-YxCF9h/197d137a-a734-4c13-b376-41039adaba82",
+     "url": "http://127.0.0.1:8080/files/report.pdf",
+     "bytes": 125
+    }
+   ],
+   "server_download_requests": 1,
+   "gaps_s": [
+    2.090763,
+    2.208164,
+    2.153227,
+    2.044846,
+    2.102958,
+    2.038106,
+    2.155673,
+    2.138061,
+    2.044113,
+    8.1943,
+    2.154899,
+    2.039533,
+    2.16926,
+    2.039132,
+    2.171542,
+    2.035579,
+    4.258008,
+    4.642037,
+    3.132769
+   ],
+   "cookies_lab": [
+    "sid"
+   ],
+   "autofill_entries": 4,
+   "run_seconds": 90.311935,
+   "task_seconds": {
+    "T01": 2.266717,
+    "T02": 6.410674,
+    "T03": 4.146544,
+    "T04": 6.32873,
+    "T05": 8.186398,
+    "T06": 4.205578,
+    "T07": 4.20763,
+    "T08": 4.211653,
+    "T09": 4.196844,
+    "T10": 4.108398,
+    "T11": 37.609359
+   },
+   "errors": [
+    "T11"
+   ],
+   "notes": []
+  }
+ },
+ "deletion": {
+  "A01__history_hour": {
+   "tag": "history_hour",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 17,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "A02__history_hour": {
+   "tag": "history_hour",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 17,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 12,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 4,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "A03__history_hour": {
+   "tag": "history_hour",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 17,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "A04__history_all": {
+   "tag": "history_all",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 17,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 17,
+    "after": 5
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "A05__history_all": {
+   "tag": "history_all",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 17,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 17,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "A06__history_all": {
+   "tag": "history_all",
+   "actor": "browser-use",
+   "History (visits table)": {
+    "before": 19,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 17,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "H01__history_hour": {
+   "tag": "history_hour",
+   "actor": "human",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 19,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 4,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 8,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 32,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "H03__history_hour": {
+   "tag": "history_hour",
+   "actor": "human",
+   "History (visits table)": {
+    "before": 24,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 22,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 3,
+    "after": 3
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S01__history_hour": {
+   "tag": "history_hour",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S02__history_hour": {
+   "tag": "history_hour",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S03__history_hour": {
+   "tag": "history_hour",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S04__history_all": {
+   "tag": "history_all",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 0
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S05__history_all": {
+   "tag": "history_all",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 5
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  },
+  "S06__history_all": {
+   "tag": "history_all",
+   "actor": "playwright",
+   "History (visits table)": {
+    "before": 18,
+    "after": 0
+   },
+   "History (downloads table)": {
+    "before": 1,
+    "after": 1
+   },
+   "History file raw bytes": {
+    "before": 31,
+    "after": 5
+   },
+   "Favicons": {
+    "before": 0,
+    "after": 0
+   },
+   "Top Sites": {
+    "before": 0,
+    "after": 0
+   },
+   "Shortcuts": {
+    "before": 0,
+    "after": 0
+   },
+   "Network Action Predictor": {
+    "before": 0,
+    "after": 0
+   },
+   "Visited Links": {
+    "before": 0,
+    "after": 0
+   },
+   "Sessions": {
+    "before": 2,
+    "after": 1
+   },
+   "Cache": {
+    "before": 5,
+    "after": 0
+   },
+   "Cookies (127.0.0.1)": {
+    "before": 1,
+    "after": 1
+   }
+  }
+ }
+}

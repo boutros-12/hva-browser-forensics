@@ -1,0 +1,212 @@
+{
+ "seed": 20261212,
+ "config_runs": [
+  {
+   "run": "CW05",
+   "config": "home_workspace"
+  },
+  {
+   "run": "CH05",
+   "config": "headless"
+  },
+  {
+   "run": "CC01",
+   "config": "cdp_attach"
+  },
+  {
+   "run": "CP02",
+   "config": "profile_reuse"
+  },
+  {
+   "run": "CC02",
+   "config": "cdp_attach"
+  },
+  {
+   "run": "CH03",
+   "config": "headless"
+  },
+  {
+   "run": "CW03",
+   "config": "home_workspace"
+  },
+  {
+   "run": "CH02",
+   "config": "headless"
+  },
+  {
+   "run": "CH01",
+   "config": "headless"
+  },
+  {
+   "run": "CC03",
+   "config": "cdp_attach"
+  },
+  {
+   "run": "CC05",
+   "config": "cdp_attach"
+  },
+  {
+   "run": "CW04",
+   "config": "home_workspace"
+  },
+  {
+   "run": "CP03",
+   "config": "profile_reuse"
+  },
+  {
+   "run": "CW01",
+   "config": "home_workspace"
+  },
+  {
+   "run": "CW02",
+   "config": "home_workspace"
+  },
+  {
+   "run": "CP01",
+   "config": "profile_reuse"
+  },
+  {
+   "run": "CH04",
+   "config": "headless"
+  },
+  {
+   "run": "CC04",
+   "config": "cdp_attach"
+  },
+  {
+   "run": "CP05",
+   "config": "profile_reuse"
+  },
+  {
+   "run": "CP04",
+   "config": "profile_reuse"
+  }
+ ],
+ "human_sessions": [
+  {
+   "participant": "P01",
+   "run": "MX01",
+   "type": "mixed",
+   "order": "AH",
+   "handoff_after_task": 7
+  },
+  {
+   "participant": "P01",
+   "run": "MX02",
+   "type": "mixed",
+   "order": "AH",
+   "handoff_after_task": 6
+  },
+  {
+   "participant": "P01",
+   "run": "MX05",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 5
+  },
+  {
+   "participant": "P01",
+   "run": "HU02",
+   "type": "human",
+   "order": null,
+   "handoff_after_task": null
+  },
+  {
+   "participant": "P01",
+   "run": "MX04",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 8
+  },
+  {
+   "participant": "P01",
+   "run": "HU01",
+   "type": "human",
+   "order": null,
+   "handoff_after_task": null
+  },
+  {
+   "participant": "P01",
+   "run": "MX06",
+   "type": "mixed",
+   "order": "AH",
+   "handoff_after_task": 5
+  },
+  {
+   "participant": "P01",
+   "run": "MX03",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 6
+  },
+  {
+   "participant": "P02",
+   "run": "MX07",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 8
+  },
+  {
+   "participant": "P02",
+   "run": "MX08",
+   "type": "mixed",
+   "order": "AH",
+   "handoff_after_task": 4
+  },
+  {
+   "participant": "P02",
+   "run": "HU03",
+   "type": "human",
+   "order": null,
+   "handoff_after_task": null
+  },
+  {
+   "participant": "P03",
+   "run": "MX10",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 3
+  },
+  {
+   "participant": "P03",
+   "run": "MX09",
+   "type": "mixed",
+   "order": "AH",
+   "handoff_after_task": 3
+  },
+  {
+   "participant": "P03",
+   "run": "HU04",
+   "type": "human",
+   "order": null,
+   "handoff_after_task": null
+  }
+ ],
+ "pilot_runs": [
+  {
+   "run": "XH00",
+   "config": "headless"
+  },
+  {
+   "run": "XP00",
+   "config": "profile_reuse"
+  },
+  {
+   "run": "XW00",
+   "config": "home_workspace"
+  },
+  {
+   "run": "XC00",
+   "config": "cdp_attach"
+  }
+ ],
+ "pilot_sessions": [
+  {
+   "participant": "P01",
+   "run": "XM00",
+   "type": "mixed",
+   "order": "HA",
+   "handoff_after_task": 2
+  }
+ ]
+}

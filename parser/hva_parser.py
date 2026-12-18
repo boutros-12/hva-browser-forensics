@@ -1,16 +1,30 @@
 #!/usr/bin/env python3
-"""hva_parser - Chromium human-vs-agent attribution parser.
+"""hva_parser v2.0 - Chromium human-vs-agent attribution framework (frozen before the held-out evaluation).
 
 Reads a Chromium profile (the folder that contains "Default/") and writes:
   timeline_l2t.csv  - unified timeline in Plaso's l2tcsv column layout (merges with `psort.py -o l2tcsv` output)
   timeline.jsonl    - the same events as JSON lines (Timesketch-friendly)
   attribution.json  - per-event labels, session indicators and a session verdict
+  segments.json     - activity segments (sessions) with a verdict each, and a label for every navigation visit
+
+Framework rules (v2.0, fixed on 2026-12-12 from the 23 development sessions only):
+  R1 anchors: a visit with FROM_API, a download saved under an automation temp path, or a search-engine bot
+     challenge page is an AGENT anchor; a visit with FROM_ADDRESS_BAR or an omnibox Shortcuts entry is a HUMAN anchor.
+  R2 segments: activity is split into segments wherever two consecutive events are more than 30 minutes apart.
+  R3 propagation: every other navigation visit takes the label of the closest earlier anchor in its segment;
+     if there is none, the closest later anchor; if the segment has no anchor, it stays "undetermined".
+  R4 segment verdict: agent if it has only agent anchors, human if only human anchors, mixed if both,
+     inconclusive if none.
+  R5 profile verdict: as in v1 (adds Network Action Predictor rows, which carry no timestamp, as human evidence).
 
 Sources: History (visits, downloads, keyword_search_terms), Shortcuts, Network Action Predictor,
 Login Data, Cookies, Web Data (autofill), Top Sites. Databases are copied before reading (read-only acquisition).
 Usage: python3 hva_parser.py <profile_dir> <out_dir>
 """
 import sys, os, json, csv, sqlite3, shutil, tempfile, datetime, statistics
+
+VERSION = "2.0"
+SEGMENT_GAP_S = 1800
 
 CORE = {0:"LINK",1:"TYPED",2:"AUTO_BOOKMARK",3:"AUTO_SUBFRAME",4:"MANUAL_SUBFRAME",5:"GENERATED",
         6:"AUTO_TOPLEVEL",7:"FORM_SUBMIT",8:"RELOAD",9:"KEYWORD",10:"KEYWORD_GENERATED"}
@@ -91,6 +105,41 @@ def parse(profile):
     verdict = "mixed/inconclusive" if agent_ev and human_ev else "agent" if agent_ev else "human" if human_ev else "inconclusive"
     return events, ind, verdict
 
+def segment(events):
+    """R1-R4. Returns (segments, visit_labels)."""
+    def anchor(e):
+        if e["artifact"] == "History.visits":
+            if "FROM_API" in e["qualifiers"] or "google.com/sorry/" in e["url"]: return "agent"
+            if "FROM_ADDRESS_BAR" in e["qualifiers"]: return "human"
+        if e["label"] == "agent:automation-download-path": return "agent"
+        if e["artifact"] == "Shortcuts": return "human"
+        return None
+    timed = [e for e in events if e["artifact"] in ("History.visits", "History.downloads", "Shortcuts")]
+    segs, cur = [], []
+    for e in timed:
+        if cur and (e["time"] - cur[-1]["time"]).total_seconds() > SEGMENT_GAP_S: segs.append(cur); cur = []
+        cur.append(e)
+    if cur: segs.append(cur)
+    out_segs, labels = [], []
+    for i, sg in enumerate(segs):
+        anchors = [(e["time"], anchor(e)) for e in sg if anchor(e)]
+        kinds = {k for _, k in anchors}
+        verdict = "mixed" if kinds == {"agent", "human"} else kinds.pop() if kinds else "inconclusive"
+        for e in sg:
+            if e["artifact"] != "History.visits" or e["redirect_hop"]: continue
+            a = anchor(e)
+            if a: lab, how = a, "anchor"
+            else:
+                before = [k for t, k in anchors if t <= e["time"]]
+                after = [k for t, k in anchors if t > e["time"]]
+                lab, how = (before[-1], "propagated") if before else (after[0], "propagated") if after else ("undetermined", "none")
+            labels.append({"time": e["time"].isoformat(), "url": e["url"], "transition": e["transition"],
+                           "qualifiers": e["qualifiers"], "segment": i, "label": lab, "basis": how})
+        out_segs.append({"segment": i, "start": sg[0]["time"].isoformat(), "end": sg[-1]["time"].isoformat(),
+                         "events": len(sg), "agent_anchors": sum(k == "agent" for _, k in anchors),
+                         "human_anchors": sum(k == "human" for _, k in anchors), "verdict": verdict})
+    return out_segs, labels
+
 def write(events, ind, verdict, out):
     os.makedirs(out, exist_ok=True)
     cols = ["date","time","timezone","MACB","source","sourcetype","type","user","host","short","desc","version","filename","inode","notes","format","extra"]
@@ -108,8 +157,11 @@ def write(events, ind, verdict, out):
                "rules": "agent if FROM_API visits, automation download paths or search-engine bot challenge; human if address-bar visits or omnibox databases; both -> mixed/inconclusive",
                "event_labels": {l: sum(e["label"] == l for e in events) for l in sorted({e["label"] for e in events})}},
               open(os.path.join(out, "attribution.json"), "w"), indent=2)
+    segs, labels = segment(events)
+    json.dump({"framework_version": VERSION, "segment_gap_s": SEGMENT_GAP_S, "segments": segs, "visit_labels": labels},
+              open(os.path.join(out, "segments.json"), "w"), indent=2)
 
 if __name__ == "__main__":
     if len(sys.argv) != 3: raise SystemExit(__doc__)
     ev, ind, v = parse(sys.argv[1]); write(ev, ind, v, sys.argv[2])
-    print(f"{len(ev)} events, verdict: {v}")
+    print(f"{len(ev)} events, profile verdict: {v}")
